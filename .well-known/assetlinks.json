@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.akashdeep803201_boop.twa",
+        "sha256_cert_fingerprints": ["DC:DA:FB:A9:00:5D:25:37:51:92:97:B7:F7:AC:17:5A:C7:B9:5E:10:42:9E:DD:E1:87:02:72:BA:A9:4E:B9:30"]
+      }
+    }]
